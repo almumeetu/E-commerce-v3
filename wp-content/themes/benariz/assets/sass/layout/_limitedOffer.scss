@@ -1,0 +1,136 @@
+@import '../utils';
+
+
+//   10. LIMITED OFFER CSS START
+
+.offer__left{
+    .product-imgs{
+        flex-direction: row-reverse;
+        @media #{ $xs, $sm } {
+            flex-direction: column;
+        }
+        .img-display{
+            overflow: hidden;
+            width: 100%;
+            .img-showcase{
+                display: flex;
+                width: 100%;
+                height: 100%;
+                transition: all 0.5s ease;
+                background: #FAFAFB;
+                border-radius: 12px;
+                img{
+                    min-width: 100%;
+                    height: 100%;
+                    background: #FAFAFB;
+                    border-radius: 12px;
+                    object-fit: cover;
+                }
+            }
+        }
+        .img-select{
+            display: flex;
+            flex-direction: column;
+            margin-right: 40px;
+            @media #{ $xs, $sm } {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+                margin-top: 20px;
+                margin-right: 0;
+            }
+            .img-item{
+                width: 200px;
+                height: 200px;
+                display: flex;
+                justify-content: center;
+                background: #FAFAFB;
+                border: none;
+                align-items: center;
+                margin-bottom: 40px;
+                border-radius: 12px;
+                padding: 15px;
+                img{
+                    width: 100%;
+                }
+                @media #{ $md } {
+                    height: 200px;
+                    width: 150px;
+                }
+                @media #{ $sm, $xs } {
+                    height: 150px;
+                    width: 150px;
+                }
+            }
+        }
+    }
+    .offer__content{
+        background: #FAFAFB;
+    }
+}
+.offer__content{
+    @media #{$xs,$sm,$md, $lg}{
+       padding-left: 0;
+    }
+    span{
+        font-size: 14px;
+        padding-bottom: 10px;
+        display: block;
+    }
+    h4{
+        padding-bottom: 5px;
+    }
+    .product__reviews{
+        i{
+            color: #FDB022;
+            margin-right: 5px;
+        }
+        padding-bottom: 40px;
+    }
+    p{
+        padding-bottom: 25px;
+    }
+    .price{
+        color: var(--st-theme-1);
+        line-height: 0;
+        margin-bottom: 72px;
+    }
+    .counters{
+        margin-bottom: 40px;
+        .count{
+            width: 108px;
+            height: 124px;
+            border: 1px solid #E6E9F0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            h3{
+                margin: 0;
+            }
+            span{}
+        }
+    }
+    .add__cart-btn{
+        i{
+            font-size: 30px;
+            color: var(--st-theme-1);
+            &:hover{
+                color: var(--st-heaing-primary);
+            }
+        }
+    }
+}
+
+.img-item:nth-child(1),
+.img-item:nth-child(2),
+.img-item:nth-child(3){
+    margin-right: 0;
+}
+.img-item:hover{
+    opacity: 0.8;
+}
+.offer__left img{
+    width: 100%;
+}

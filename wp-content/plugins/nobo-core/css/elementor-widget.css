@@ -1,0 +1,44 @@
+.sz-elementor-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.sz-elementor-menu ul li:hover a {
+  color: #f04a00;
+}
+
+/* SZ List Elements Start */
+.custom-icon-list li {
+  padding: 10px;
+  font-size: 1.4rem;
+}
+
+.custom-list.number ul li {
+  list-style-type: decimal;
+}
+
+.custom-list.icon ul li {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.custom-list.dot ul li {
+  list-style-type: disc;
+}
+.custom-icon-img {
+  width: 20px;
+  height: 20px;
+}
+/*Recent post widgets*/
+
+.recent__post-ft {
+  padding-bottom: 20px;
+}
+.blog__date_at{
+  font-size: 12px;;
+}
+.recent__img_wth{
+  width: 100px;
+  height: 100px;
+}

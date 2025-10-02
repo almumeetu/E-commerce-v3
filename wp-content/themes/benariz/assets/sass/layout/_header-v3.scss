@@ -1,0 +1,26 @@
+@import "../utils";
+
+.header__area-v3 {
+    .header__top-area {
+        p{
+            color: var(--st-text-top-header);
+        }
+        .top__nav-btn {
+            text-align: right;
+            .explore__btn {
+                border-radius: unset;
+                padding: 8px 20px;
+                display: inline !important;
+            }
+        }
+        @media(max-width: 991px) {
+            padding: 8px 0;
+        }
+    }
+    .header__main-area .main__menu ul {
+        justify-content: flex-start;
+    }
+    .header__mid-area {
+        background: #fff;
+    }
+}

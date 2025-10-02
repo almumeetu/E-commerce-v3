@@ -1,0 +1,31 @@
+@import '../utils';
+
+.benariz__popup-video {
+    height: 120px;
+    width: 120px;
+    background-color: #F04A00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    outline: 20px solid rgba(255, 255, 255, 0.1);
+
+    i {
+        color: #FAFAFB;
+        font-size: 45px;
+    }
+}
+.play-button-main-wapper{
+    display: flex;
+    .play-button-wapper{
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 1px solid #ffffff;
+        color: #ffffff;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,74 @@
+@import '../utils';
+
+.entry-content{
+    h2.wp-block-heading{
+        font-size: 48px;
+        line-height: 60px;
+        margin: 16px 0;
+        @media(max-width:768px){
+            font-size: 32px;
+            line-height: 48px;
+        }
+    }
+    h5.wp-block-heading{
+        color: #414652;
+    }
+    p{
+        
+        color: var(--st-text-body);
+    }
+    ul.wp-block-list{
+        list-style-type: disc;
+        margin-left: 30px;
+        padding: 15px 0;
+        li{
+            list-style-type: disc;
+            color: #70747D;
+            font-weight: 400;
+        }
+    }
+    figure img{
+        width: 100% !important;
+        height: 600px !important;
+        object-fit: cover;
+        border-radius: 12px;
+        margin: 16px 0;
+        @media (max-width:768px){
+            height: 400px !important;
+        }
+    }
+    .wp-block-group{
+        text-align: center;
+        gap: 40px;
+        justify-content: space-between;
+        figure img{
+            width: 100% !important;
+            height: 300px !important;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        figure{
+            width: 100%;
+        }
+    }
+    .wp-block-table table{
+        margin: 16px 0;
+        tr{
+            background-color: #FAFAFB;
+            min-height: 48px;
+            td{
+                color: #70747D;
+                padding: 10px 40px;
+            }
+            th{
+                color: #000000;
+            }
+            td, th{
+                border: 1px solid #E6E9F0;
+            }
+        }
+        @media #{$sm, $xs}{
+            width: 900px;
+        }
+    }
+}

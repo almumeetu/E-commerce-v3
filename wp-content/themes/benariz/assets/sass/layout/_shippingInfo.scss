@@ -1,0 +1,244 @@
+@import '../utils';
+
+
+//   09. Shipping CSS START
+
+.shipping__info, .benariz__shipping-info{
+    .container{
+        max-width: 90%;
+    }
+    .free__shipping{
+        justify-content: left;
+        transition: border-color 0.5s ease, color 0.5s ease;
+        &:hover{
+            border-color: var(--st-theme-1);
+        }
+        .shipping__content{
+            a{
+                h6{
+                    line-height: 24px;
+                    margin: 0;
+                }
+            }
+            p{
+                font-size: 14px;
+                margin: 0;
+            }
+        }
+    }
+}
+
+
+// 10. CTA CSS START HERE
+.cta__section{
+    @media #{$xs,$sm}{
+        padding-bottom: 100px;
+        padding-top: 35px;
+    }
+    h3{
+        color: var(--st-common-white);
+        @media #{$xs,$sm,$md}{
+            font-size: 40px;
+            line-height: 50px;
+            padding-top: 20px;
+           
+        }
+        @media #{$xs,$sm}{
+            padding-top: 50px;
+           
+        }
+        
+    }
+    p{
+        color: var(--st-common-white);
+    }
+}
+.subscribe__form-wrapper {
+    max-width: 480px;
+    width: 100%;
+    margin: 0 auto;
+}
+.cta__subscribe {
+    form{
+        margin-top: 30px;
+        input[type="email"]{
+            padding-left: 15px;
+            padding-right: 15px;
+            border-radius: 10px 0  0 10px;
+            border: none;
+            outline: none;
+            height: 54px;
+            width: 65%;
+            &::placeholder{
+                color: var(--st-grey-1);
+            }
+            @media #{$xs,$sm}{
+                width: 60%;
+               
+            }
+        }
+        button{
+            width: 35%;
+            height: 54px;
+            background: red;
+            color: #fff;
+            font-weight: 600;
+            margin: 0 0 0 -6px;
+            border: none;
+            padding: 1px 30px 0 30px;
+            border-radius: 0 10px 10px 0;
+            outline: none;
+            @media #{$xs }{
+                padding: 14.5px 0;
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+// 10. CTA Medical CSS START HERE
+.cta__section_medical{
+    @media #{$xs,$sm}{
+        padding-bottom: 200px;
+        padding-top: 35px;
+    }
+    h3{
+        color: var(--st-common-black);
+        @media #{$xs,$sm,$md}{
+            font-size: 40px;
+            line-height: 50px;
+            padding-top: 20px;
+           
+        }
+        @media #{$xs,$sm}{
+            padding-top: 50px;
+           
+        }
+        
+    }
+    p{
+        color: var(--st-common-black);
+    }
+    form{
+        margin-top: 30px;
+        input[type="email"]{
+
+            width: 62%;
+            border: 1px solid #CDDBF5;
+            border-radius: 30px;
+            margin-right: 19px;
+            padding: 0 15px;
+            outline: none;
+            height: 50px;
+            &::placeholder{
+                color: var(--st-grey-1);
+            }
+            @media #{$xs,$sm}{
+                width: 100%;
+               
+            }
+        }
+        button{
+            background: var(--st-theme-1);
+            color: #fff;
+            font-weight: 600;
+            border-radius: 999px;
+            outline: none;
+            @media #{$xs,$sm}{
+                padding: -1px;
+                margin-top: 10px;
+            }
+        }
+    }
+}
+
+// 11. SOCIAL EVENTS CSS START HERE
+.social__events{
+    width: 80%;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+    position: absolute;
+    right: 10%;
+    background: #fff;
+    padding: 30px 20px;
+    margin-top: -35px;
+    border-radius: 10px;
+    @media #{$xs,$sm}{
+       margin-top: -140px;
+    }
+    .social__icon-f{
+        nav{
+            ul{
+                display: flex;
+                @media #{$lg,$md,$sm,$xs}{
+                    justify-content: center;
+                    margin-bottom: 25px;
+                }
+                li{
+                    margin: 0 15px;
+                    list-style: none;
+                    @media #{$xs}{
+                        margin: 0 7px;
+                    }
+                    @media #{$sm}{
+                        margin: 0 10px;
+                    }
+                    i{
+                        font-size: 30px;
+                        color: var(--st-heading-primary);
+                        width: 50px;
+                        height: 50px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        background-color: #F2F4F7;
+                        border-radius: 50%;
+                        transition: background-color 0.3s ease-in, color 0.3s ease-in-out;
+                        @media #{$xs}{
+                            width: 30px;
+                            height: 30px;
+                            font-size: 24px;
+                        }
+                        @media #{$sm}{
+                            width: 35px;
+                            height: 35px;
+                            font-size: 26px;
+                        }
+                        &:hover{
+                            background: var(--st-theme-1);
+                            color: var(--st-common-white);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .footer__navigations{
+        ul{
+            display: flex;
+            justify-content: end;
+            align-items: center;
+            @media #{$lg,$md,$sm,$xs}{
+                justify-content: center;
+            }
+            @media #{$xs,$sm}{
+                flex-direction: column;
+            }
+            li{
+                list-style: none;
+                padding-left: 27px;
+                @media #{$xs,$sm}{
+                    padding: 10px 0;
+                }
+                a{
+                    color: #414652;
+                    &:hover{
+                        color: var(--st-theme-1);
+                    }
+                }
+                &:last-child{
+                    margin-right: 20px;
+                }
+            }
+        }
+    }
+}

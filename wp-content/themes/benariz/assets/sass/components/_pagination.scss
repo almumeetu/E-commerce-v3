@@ -1,0 +1,41 @@
+// Blog page pagination 
+.blog__pagination {
+    text-align: center;
+    padding: 25px 0;
+    .pagination {
+        justify-content: center;
+        gap: 5px;
+    }
+    .page-numbers {
+        color: var(--st-theme-1);
+        display: inline-block;
+        outline: 1px dashed var(--st-theme-1);
+        outline-offset: 4px;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        margin-right: 13px;
+        &:hover {
+            background-color: var(--st-theme-1);
+            color: var(--st-common-white);
+            border: none;
+           
+        }
+        
+    }
+    .current {
+      background-color: var(--st-theme-1);
+      color: var(--st-common-white);
+  }
+  @media #{$tab} {
+    .page-numbers {
+        margin-top: 10px;
+        width: 25px;
+        height: 25px;
+        line-height: 25px;
+        margin-right: 10px; 
+        font-size: 16px;
+    }
+  }
+  }

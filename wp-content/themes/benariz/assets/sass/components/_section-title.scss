@@ -1,0 +1,107 @@
+
+@import '../utils';
+
+
+section{
+    @media #{$md,$lg}{
+       padding-top: 5rem;
+    }
+    @media #{$sm,$xs}{
+        padding-top: 3rem;
+     }
+}
+section.tab__area {
+    @media #{$md,$lg}{
+       padding-top: 0;
+    }
+    @media #{$sm,$xs}{
+        padding-top: 0;
+    }
+}
+section.blog__v3 {
+    @media #{$md,$lg}{
+       padding-top: 0;
+    }
+    @media #{$sm,$xs}{
+        padding-top: 0;
+     }
+}
+.shipping__info{
+    @media #{$md,$lg}{
+        padding-bottom: 5rem;
+     }
+     @media #{$sm,$xs}{
+        padding-bottom: 3rem;
+      }
+}
+.section__title{
+    span{
+        @media #{$xs,$sm,$md}{
+        }
+    }
+}
+.sub__title{
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--st-theme-1);
+    display: block;
+    @media #{$xs,$sm}{
+        font-size: 18px !important;
+    }
+    @media #{$md}{
+        font-size: 20px;
+    }
+    @media #{$lg,$xl}{
+        font-size: 28px;
+    }
+}
+.main__title{
+    @media #{$xs}{
+        font-size: 30px ;
+        padding-bottom: 20px !important;
+    }
+    @media #{$sm}{
+        font-size: 35px ;
+        padding-bottom: 0 !important;
+    }
+    @media #{$md}{
+        font-size: 40px ;
+    }
+    @media #{$lg,$xl}{
+        font-size: 50px ;
+    }
+    span{
+        color: var(--st-theme-1);
+    }
+}
+.tab__title{
+    @media #{$xs,$sm}{
+        padding-bottom: 0 !important;
+    }
+
+}
+h3{
+    @media #{$xs,$sm}{
+        font-size: 30px !important;
+        line-height: 40px !important;
+    }
+}
+h4{
+    @media #{$xs,$sm}{
+        font-size: 24px !important;
+        line-height: 34px !important;
+    }
+}
+
+h5{
+    @media #{$xs,$sm}{
+        font-size: 20px !important;
+        line-height: 30px !important;
+    }
+}
+h6{
+    @media #{$xs,$sm}{
+        font-size: 18px !important;
+        line-height: 28px !important;
+    }
+}

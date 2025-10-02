@@ -1,0 +1,275 @@
+.login__register-wrap {
+    .reset__message, .register__form, .reset__password-form {
+        display: none;
+    }
+    .reset__message, .error__message, .success__message {
+        background: rgb(230, 233, 240);
+        width: 100%;
+        max-width: 490px;
+        margin: 40px auto 0 auto;
+        border-radius: 5px;
+        .reset__success-message {
+            padding: 20px;
+            color: green;
+            a {
+                color: var(--st-theme-1);
+            }
+        }
+        .reset__error-message {
+            padding: 20px;
+            color: #f04a00;
+            span {
+                color: #000;
+                cursor: pointer;
+            }
+        }
+    }
+    .verification-inputs {
+            input {
+                width: 60px;
+                height: 60px;
+                border: 1px solid #E6E9F0;
+                border-radius: 8px;
+                padding: 20px;
+                margin-right: 30px;
+                &:first-child {
+                    margin-left: 30px;
+                }
+            }
+    }
+    .login__right-area {
+        box-shadow: 0px 0px 20px 0px #0000000D;
+        .form__wrapper {
+            text-align: center;
+            .login__register-buttons {
+                background: #F2F4F7;
+                border-radius: 50px;
+                display: inline-block;
+                margin-top: 40px;
+                padding: 8px 30px;
+                .btn {
+                    font-size: 24px;
+                    font-weight: 500;
+                    color: #70747D;
+                    &:focus {
+                        box-shadow: none;
+                    }
+                }
+                .active {
+                    color: var(--st-theme-1);
+                    font-weight: 700;
+                    background: #fff;
+                    padding: 6px 40px;
+                    border-radius: 50px;
+                    span {
+                        border: none;
+                    }
+                }
+                span {
+                    border-bottom: 1px solid grey;
+                }
+            }
+            .form__field {
+                width: 100%;
+                max-width: 460px;
+                margin: 0 auto;
+            }
+            .logo {
+                img {
+                    width: 100%;
+                    max-width: 116px !important;
+                    height: auto;
+                    padding: 25px 0 20px 0;
+                }
+            }
+            .main-title {
+                font-size: 32px;
+            }
+            .sub-title {
+                margin-bottom: 30px;
+                color: #A0A3A9;
+                font-size: 18px;
+                font-weight: 400;
+                a{
+                    border-bottom: 1px solid #A0A3A9;
+                }
+            }
+            .login__form {
+                display: block;
+            }
+            .form__input-field {
+                input {
+                    width: 100%;
+                    border: 1px solid #E6E9F0;
+                    border-radius: 8px;
+                    height: 56px;
+                    padding: 20px;
+                    &::placeholder {
+                        margin-left: 10px;
+                        color: #A0A3A9;
+                    }
+                }
+            }
+            .password__show-icon {
+                position: absolute;
+                margin-left: -40px;
+                margin-top: 15px;
+                color: #A0A3A9;
+                cursor: pointer;
+            }
+            .form__remember-me {
+                float: left;
+                input {
+                    width: 16px;
+                    height: 16px;
+                }
+                span {
+                    color: #A0A3A9;
+                    position: absolute;
+                    margin-left: 8px;
+                    margin-top: -2px;
+                    font-size: 18px;
+                }
+            }
+            .reset__password-button {
+                margin-top: -30px;
+            }
+            .custom-reset-password, .verification_wrapper {
+                .logo {
+                    margin-top: 40%;
+                }
+            }
+            .woocommerce-form-login__submit, .woocommerce-form-register__submit, .reset__password-button, .woocommerce-form-confirm-password__submit {
+                width: 100%;
+            }
+            .woocommerce-form-confirm-password__submit {
+                margin-top: -30px;
+            }
+            .woocommerce-form-verify__submit {
+                margin-top: -10px !important;
+            }
+            .woocommerce-form-verify__submit {
+                width: 76%;
+                margin: 0 auto;
+            }
+            .lost__password {
+                float: right;
+                color: #002366;
+                font-size: 18px;
+            }
+            .login__register-submit {
+                padding-top: 50px;
+            }
+        }
+    }
+}
+.page-id-2625 {
+    .elementor {
+        .elementor-element {
+            margin-top: 0 !important;
+        }
+    }
+}
+.reset__link-expired {
+    padding: 30px 0 60px 0;
+    a {
+        color: var(--st-heading-primary);
+    }
+}
+
+// Responsive
+@media(max-width:767px){
+    .login__register-wrap {
+        .login__left-area {
+            display: none;
+        }
+    }
+}
+@media(max-width:520px){
+    .login__register-wrap {
+        .login__right-area {
+            .form__wrapper {
+                .form__field {
+                    max-width: 100%;
+                    padding: 30px;
+                }
+            }
+        }
+    }
+}
+@media(max-width:414px){
+    .login__register-wrap {
+        .login__right-area {
+            .form__wrapper {
+                .form__remember-me {
+                    span {
+                        position: relative;
+                    }
+                }
+                .lost__password {
+                    float: left;
+                    margin: 7px 0 14px 0;
+                }
+            }
+        }
+    }
+}
+@media (min-width: 460px) and (max-width: 767px) {
+    .login__register-wrap {
+        .login__right-area {
+            .form__wrapper {
+                .form__field {
+                    .explore__btn {
+                        margin-bottom: 42px;
+                    }
+                }
+            }
+        }
+    }
+
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .login__register-wrap {
+        .login__left-area {
+            .login__image {
+                img {
+                    height: 630px;
+                    object-fit: fill;
+                }
+            }
+        }
+        .login__right-area {
+            .form__wrapper {
+                .login__register-buttons {
+                    padding: 8px 15px;
+                }
+                .form__remember-me {
+                    span {
+                        position: relative;
+                    }
+                }
+                .lost__password {
+                    float: left;
+                    margin: 7px 0 14px 0;
+                }
+            }
+        }
+    }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+    .login__register-wrap {
+        .login__right-area {
+            .form__wrapper {
+                .form__field {
+                    padding: 0 30px;
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:441px){
+    .header__area .header__mid-area .wishlist__account ul li {
+        display: block;
+    }
+}

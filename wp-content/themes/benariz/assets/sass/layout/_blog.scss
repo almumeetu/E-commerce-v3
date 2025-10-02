@@ -1,0 +1,365 @@
+@import '../utils';
+
+// 05 Blog CSS START
+
+.blog-show {
+    .author {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    .author__name {
+        font-size: 14px;
+    }
+}
+.blog-post {
+    @media #{$xs,$sm,$md, $lg}{
+        margin-bottom: 30px;
+    }
+    .blog__img{
+        border-radius: 12px;
+        overflow: hidden;
+        &:hover img{
+            transform: scale(1.1) translate(4px, 4px);
+            border-radius: 12px;
+        }
+        img{
+            transition: transform 1s ease, translate 1s ease; 
+            border-radius: 12px;
+        }
+    }
+    .blog__author{
+        margin-top: 20px;
+        margin-bottom: 10px;
+        @media #{$xs,$sm,$md,$lg}{
+            margin-top: 5px;
+        }
+        a{
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            line-height: 33px;
+            img{
+                margin-right: 10px;
+                @media #{$xs,$sm,$md,$lg,$xl,$xxl}{
+                    margin-left: 5px;
+                    margin-right: 5px;
+                   
+                }
+            }
+
+        }
+    }
+    .small__blog-author {
+        margin-top: 0 !important;
+        h4{
+            @media #{$xs,$sm,$md,$lg}{
+                margin-top: 15px;
+            }
+        }
+        .author {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            img {
+                width: 5px;
+                height: 5px;
+            }
+        }
+    }
+    h4{
+        transition: color .4s ease-in-out;
+        @media #{$xs,$sm,$md,$lg,$xl}{
+           font-size: 25px;
+           line-height: 40px;
+           
+        }
+        &:hover{
+            color: var(--st-theme-1);
+        }
+    }
+}
+.blog-meta {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    span {
+        font-size: 14px;
+        line-height: 33px;
+    }
+    .author {
+        img, a {
+            display: inline;
+        }
+        
+    }
+}
+.blog__views{
+    img{
+        width: 16px;
+    }
+}
+.main__title {
+    text-transform: capitalize;
+}
+.f__product-small{
+    @media #{$xs}{
+       margin-bottom: 30px;
+        
+     }
+}
+.blog-show{
+    .blog__author{
+        @media #{$xs,$sm}{}
+        flex-direction: column !important;
+        align-items: start !important;
+    }
+}
+
+.small__p-wrapper{
+    margin-bottom: 30px;
+    @media #{$md,$sm,$lg,$xl,$xxl, $xxxl}{
+       margin-bottom: 30px;
+        
+     }
+}
+
+.blog__v2-wrapper{
+    .blog__v2{
+        .blog__img{
+            position: relative;
+            img{
+                @media #{$xxl, $xl}{
+                    max-width: 552px;
+                    width: 100%;
+                }
+                @media #{ $lg } {
+                    height: 700px;
+                }
+                @media #{ $sm, $xs } {
+                    height: 232px;
+                    width: 100%;
+                }
+                height: 444px;
+                object-fit: cover;
+                border-radius: 12px;
+                @media #{ $md }{
+                    width: 100%;
+                }
+            }
+            .blogimg__content{
+                position: absolute;
+                background-color: #fff;
+                bottom: -55px;
+                -webkit-box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, .05);
+                box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, .05);
+                border-radius: 8px;
+                padding: 40px;
+                left: 150px;
+                @media #{$xs}{
+                    left: 0px;
+                }
+                @media #{ $md } {
+                    left: 50%;
+                    transform: translateX(-50%);
+                    width: 95%;
+                }
+                @media #{ $lg, $sm, $xs } {
+                    position: unset;
+                    margin-top: 30px;
+                }
+                @media (min-width:1200px) and (max-width:1400px){
+                    left: 0px;
+                    bottom: -100px;
+                }
+                @media (min-width:992px) and (max-width:1080px){
+                    left: 0px;
+                }
+                .publish__details{
+                    margin-bottom: 12px;
+                    @media (max-width:420px) {
+                        flex-direction: column;
+                        align-items: flex-start !important;
+                    }
+                    .date{
+                        color: #70747D;
+                        i{
+                            margin-right: 10px;
+                        }
+                    }
+                    .by__admin{
+                        color: #70747D;
+                        margin-left: 30px;
+                        svg{
+                            margin-right: 10px;
+                        }
+                        @media (max-width:420px) {
+                            margin-left: 0 !important;
+                        }
+                    }
+                }
+                h6{
+                    font-size: 24px;
+                    font-style: normal;
+                    font-weight: 600;
+                    line-height: 32px;
+                }
+                p{
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 28px;
+                    margin-bottom: 20px;
+                }
+                .simple__btn{
+                    cursor: pointer;
+                    color: var(--st-theme-1);
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+    .small__blog{
+        .blog__right{
+            height: 232px;
+            @media #{$sm, $xs, $lg}{
+                margin-bottom: 30px;
+            }
+        }
+        img{
+            @media #{$xxl, $xl, $md}{
+                max-width: 404px;
+                width: 100%;
+            }
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            @media #{$sm, $xs}{
+                width: 100%;
+            }
+        }
+        .blogimg__content-small{
+            background-color: #fff;
+            -webkit-box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, .05);
+            box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, .05);
+            border-radius: 8px;
+            padding: 40px;
+            @media #{$sm, $xs}{
+                margin-left: 0px;
+            }
+            @media (min-width:992px) and (max-width:1250px){
+                margin-left: 20px;
+            }
+            @media #{ $lg } {
+                margin-left: 0;
+            }
+            .publish__details{
+                margin-bottom: 12px;
+                @media (max-width:420px){
+                    flex-direction: column !important;
+                    align-items: flex-start !important;
+                }
+                .date{
+                    color: #70747D;
+                    i{
+                        margin-right: 10px;
+                    }
+                }
+                .by__admin{
+                    color: #70747D;
+                    margin-left: 30px;
+                    svg{
+                        margin-right: 10px;
+                    }
+                }
+            }
+            h6{
+                font-size: 24px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: 32px;
+                margin-bottom: 25px;
+            }
+            .simple__btn{
+                cursor: pointer;
+                color: var(--st-theme-1);
+                font-weight: 600;
+            }
+        }
+    }
+    .right-small-blog{
+        @media #{ $md }{
+            margin-top:  90px;
+        }
+        @media #{ $sm, $xs }{
+            margin-top:  30px;
+        }
+    }
+}
+@media (min-width:1200px) and (max-width:1453px){
+    .small__blog .publish__details{
+        flex-direction: column;
+    }
+    .small__blog .by__admin{
+        margin-left: 0px !important;
+    }
+}
+
+.small__blog .by__admin {
+    @media (max-width:420px){
+        margin-left: 0 !important;
+    }
+}
+
+
+// Jewelry Blog Style
+.blog__v4-wrapper {
+    .blog__img {
+        height: 430px;
+        @media #{$xs} {
+            height: 360px;
+        }
+        a {
+            height: 100%;
+            img {
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+    .blog__author {
+        font-size: 18px;
+        gap: 30px;
+        padding: 20px 0 10px 0;
+        @media #{$xxl} {
+            gap: 20px;
+            font-size: 16px;
+        }
+        @media #{$xl} {
+            gap: 15px;
+            font-size: 14px;
+        }
+        @media #{$xxs} {
+            gap: 10px;
+        }
+    }
+    .jewelry__btn {
+        margin-top: 24px;
+        background: #fff;
+	    color: #A57E60;
+        border: 1px solid #A57E60;
+        &::after {
+            background: #A57E60;
+        }
+        &:hover {
+            color: #fff;
+        }
+        .btn__wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}

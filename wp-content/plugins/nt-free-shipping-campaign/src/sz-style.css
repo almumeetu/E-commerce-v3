@@ -1,0 +1,57 @@
+.progress__bar-bottom {
+  padding: 30px 0 60px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.progress__bar-bottom .bar__bottom-wrapper {
+  border: 1px solid rgb(230, 233, 240);
+  border-radius: 8px;
+  width: 80%;
+  margin: 0 auto;
+  padding: 12px 40px 26px 40px;
+}
+@media (max-width: 991px) {
+  .progress__bar-bottom .bar__bottom-wrapper {
+    padding: 12px 30px 26px 30px;
+    width: 100%;
+  }
+}
+@media (max-width: 575px) {
+  .progress__bar-bottom .bar__bottom-wrapper {
+    padding: 12px 20px 26px 20px;
+  }
+}
+.progress__bar-bottom .bar__bottom-wrapper p {
+  color: rgb(112, 116, 125);
+}
+.progress__bar-bottom .bar__bottom-wrapper p span {
+  color: rgb(0, 35, 102);
+  font-weight: 600;
+}
+.progress__bar-bottom .bar__bottom-wrapper .progress__bar-wrapper .progress {
+  position: relative;
+  height: 4px;
+  overflow: visible !important;
+}
+.progress__bar-bottom .bar__bottom-wrapper .progress__bar-wrapper .progress .progress-bar {
+  background-color: #F04A00;
+  position: relative;
+  overflow: visible !important;
+}
+.progress__bar-bottom .bar__bottom-wrapper .progress__bar-wrapper .progress .progress-bar .progress-icon {
+  position: absolute;
+  right: 0px;
+  top: -14px;
+  color: #F04A00;
+  font-size: 20px;
+  z-index: 999;
+  border: 1px solid #F04A00;
+  padding: 0px 5px;
+  background-color: #fff;
+  border-radius: 3px;
+}
+.progress__bar-bottom .bar__bottom-wrapper .progress__bar-wrapper .progress .progress-bar .progress-icon svg {
+  width: 28px;
+  height: 28px;
+}/*# sourceMappingURL=sz-style.css.map */

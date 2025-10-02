@@ -1,0 +1,205 @@
+@import '../utils';
+
+.contact__us-wrapper {
+    padding: 60px;
+    border: 1px solid #E6E9F0;
+    border-radius: 12px;
+}
+.contact__us-left {
+    margin-right: 40px;
+    @media #{$tab} {
+        margin-right: 0;
+    }
+    .section__title {
+        span {
+            margin-bottom: 20px;
+
+            @media #{$xs,$sm,$md} {
+                margin-bottom: 10px;
+            }
+        }
+
+        .main__title {
+            font-weight: 700;
+            @media #{$tab} {
+                padding-bottom: 0 !important;
+            }
+        }
+
+        padding-bottom: 40px;
+        @media #{$tab} {
+            padding-bottom: 20px;
+        }
+        @media #{$xs} {
+            padding-bottom: 10px;
+        }
+    }
+
+    form {
+        margin-top: 10px;
+
+        .form-control {
+            @media #{$xs} {
+                padding: 10px;
+                &::placeholder {
+                    font-size: 15px;
+                    padding: 10px;
+                  }
+            }
+            padding: 18px 15px;
+            border-radius: 8px;
+            input:nth-of-type(1) {
+                margin-bottom: 28px;
+                @media #{$tab} {
+                    margin-bottom: 18px;
+                }
+              }
+           
+        }
+        @media #{$tab} {
+            .mb-30 {
+                margin-bottom: 18px;
+            }
+        }
+        .p__name-email {
+            padding: 0 0 28px 0;
+            @media #{$tab} {
+                padding: 0 0 18px 0;
+                flex-direction: column;
+                gap: 18px;
+                
+            }
+            input:nth-of-type(1) {
+                margin-right: 28px;
+                @media #{$tab} {
+                    margin-right: 18px;
+                }
+              }
+        }
+
+        textarea {
+            border: 1px solid rgba(230, 233, 240, 1);
+            border-radius: 8px;
+        }
+
+        .coupon__btn {
+            margin-top: 30px;
+            @media #{$tab} {
+                margin-top: 18px;
+            }
+            @media #{$xs} {
+                padding: 7px 20px;
+                font-size: 15px;
+            }
+            display: inline-block;
+            padding: 12px 44px;
+            border-radius: 12px;
+        }
+    }
+}
+.contact__us-right {
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    h4 {
+        font-size: 30px;
+        color: #414652;
+        padding-bottom: 20px;
+    }
+    iframe {
+        height: 220px;
+    }
+    .contact__info {
+        margin-top: 22px;
+        .info__item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            @media #{$xs} {
+                margin-bottom: 5px;
+            }
+        }
+        i {
+            margin-right: 10px;
+            font-size: 22px;
+            color: #70747D;
+            @media #{$xs} {
+                font-size: 18px;
+            }
+        }
+        p {
+            margin: 0;
+            color: #70747D;
+            font-weight: 400;
+            @media #{$lg, $md} {
+                font-size: 16px;
+            }
+            @media #{$xs} {
+                font-size: 12px;
+            }
+        }
+    }
+    .p__social-icon {
+        margin-left: -5px;
+        padding: 0;
+        nav ul li i {
+            color: #70747D;
+            font-size: 16px;
+            width: 28px;
+            height: 28px;
+        }
+    } 
+}
+@media #{$xs} {
+    .contact__us-right {
+        padding: 15px;
+    }
+    .contact__us-wrapper {
+        padding: 20px;
+    }
+}
+.benariz__contact-form {
+    padding: 40px;
+    @media #{$xs} {
+        padding: 20px;
+    }
+    border: 1px solid #E6E9F0;
+    border-radius: 12px;
+    .wpcf7-submit {
+        margin-top: 12px;
+        cursor: pointer;
+        text-align: center;
+        background-color: var(--st-theme-1);
+        color: var(--st-common-white);
+        border: 1px solid var(--st-theme-1);
+        font-size: 18px;
+        line-height: 27px;
+        padding: 12px 20px;
+        font-weight: 600;
+        border-radius: 7px;
+        transition: border 0.4s ease-in-out, color 0.4s ease-in-out,
+          background-color 0.4s ease-in-out !important;
+        &:hover {
+          border-color: var(--st-theme-1);
+          background-color: var(--st-common-white);
+          color: var(--st-theme-1);
+        }
+    }
+    .p__name-email {
+        width: 100%;
+        padding-bottom: 12px;
+        p { 
+            display: flex;
+            @media #{$xs} {
+                flex-direction: column;
+                gap: 0;
+            }
+            gap: 12px;
+            width: 100%;
+            span {
+                width: 100%;
+            }
+        }
+
+    }
+}

@@ -1,0 +1,46 @@
+@import "../utils";
+
+.benariz__faq-wrapper {
+  margin: 0 auto;
+  .accordion-item {
+    border: none;
+    margin-bottom: 28px;
+    @media #{$xs} {
+      margin-bottom: 18px;
+    }
+  }
+  .accordion-button {
+    background-color: #fff;
+    box-shadow: none;
+    padding: 16px 24px;
+    font-size: 18px;
+    line-height: 28px;
+    color: #70747d;
+    font-weight: 600;
+    box-shadow: 0 0 24px #00000008;
+    border-radius: 4px;
+    .icon__toggle {
+      margin-left: 10px;
+      transition: transform 0.5s ease;
+    }
+  }
+  .accordion-body {
+    padding: 16px 24px;
+    background-color: #fafafb;
+    border: 0 0 4px 4px;
+    p {
+      margin-bottom: 0;
+      color: #70747d;
+      line-height: 28px;
+      font-weight: 400;
+    }
+  }
+
+  .accordion-collapse .accordion-body {
+    border-top: none;
+  }
+
+  .accordion-button::after {
+    display: none;
+  }
+}

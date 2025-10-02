@@ -1,0 +1,103 @@
+.redux-group-tab  {
+    h2, h3 {
+        color: #161616;
+        background-color: #dceeff !important;
+        line-height: 46px;
+        padding: 0 20px !important;
+        margin: 20px 0;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 14px;
+        letter-spacing: 1px;
+        border: 0;
+        border-left: 5px solid #0068c8;
+    }
+}
+
+/***************** 3. Meta Boxes *****************/
+.ts-meta-box-field{
+	width: 100%; 
+	overflow: hidden;
+	margin-bottom: 6px;
+}
+.form-table td.ts-meta-box-field{
+	width: 85%
+}
+.ts-meta-box-field label{
+	float: left;
+	line-height: 28px;
+	width: 27%;
+	font-weight: 600;
+}
+.ts-meta-box-field .field{
+	float: left;
+	width: 68%
+}
+.ts-meta-box-field .field input:not(.colorpicker):not(.wp-picker-clear), 
+.ts-meta-box-field .field select, .ts-meta-box-field .field textarea{
+	min-width: 250px;
+}
+.ts-meta-box-field .field textarea{
+	height: 100px;
+	width: 364px;
+}
+.ts-meta-box-field .field input[type="button"]{
+	font-size: 13px;
+	line-height: 30px;
+	margin-left: 5px;
+	min-width: 50px !important;
+	padding: 0 5px;
+	border: none;
+	background-color: #00aef0; 
+	color: #fff;
+}
+.ts-meta-box-field .field input[type="button"]:hover{
+	background-color: #0089bd; 
+	cursor: pointer
+}
+.ts-meta-box-field .field input[type="button"]:disabled{
+	background-color: #ebebeb; 
+	color: #666
+}
+.ts-meta-box-field .field input[type="button"]:disabled:hover{
+	cursor: auto
+}
+.ts-meta-box-field .field input[type="button"].wp-picker-clear{
+	padding: 0
+}
+.ts-meta-box-field .field input.upload_field{
+	width:65%;
+}
+.ts-meta-box-field .field .preview-image{
+	max-width: 50%; 
+	max-height: 200px; 
+	margin-top: 5px; 
+	margin-left: 1px; 
+	display: block;
+}
+.ts-meta-box-field .field .description{
+	display: block;
+	font-style: italic;
+}
+.ts-meta-box-field.ts-heading-box{
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+.ts-meta-box-field.ts-heading-box h2{
+	margin-bottom: 0 !important; 
+	font-size: 20px !important; 
+	background-color: rgba(240,240,241,0.5);
+}
+
+#page_options.ts-hidden{
+	display: none !important
+}
+
+.admin__order-cancel-reasons {
+    ul {
+        margin-left: 30px;
+        li {
+            list-style: disc;
+        }
+    }
+}

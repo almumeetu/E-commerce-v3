@@ -1,0 +1,129 @@
+@import "../utils";
+
+.header__area-v2 {
+    border-bottom: 1px solid #E6E9F0;
+    .top__nav{
+        p{
+            font-size: 14px;
+            color: var(--st-text-top-header);
+        }
+        ul {
+            justify-content: flex-end;
+        }
+    }
+
+    .header__mid-area {
+        @media (max-width: 991px){
+            padding: 20px 0;
+        }
+        padding: 0;  
+        .logo {
+            img {
+                @media #{ $lg }{
+                    width: 100%;
+                }
+            }
+        }
+        @media #{ $md, $sm, $xs } {
+            .account__area-wrapper {
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-end;
+                align-items: center;
+                gap: 30px;
+            }
+        }
+        @media #{ $xs } {
+            .account__area-wrapper { 
+                padding-top: 20px;
+                justify-content: space-between;
+            }
+        }
+    }
+    .header__main-area {
+        background: #fff;
+        .main__menu{
+            ul{
+                justify-content: center;
+                @media #{ $lg } {
+                    justify-content: center;
+                }
+                li{
+                    @media(max-width: 991px) {
+                        padding: 0;
+                    }
+                    a{
+                        color: var(--st-heading-primary);
+                        &:hover{
+                            color: var(--st-theme-1);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .wishlist__account {
+        @media #{ $lg, $sm } {
+            .sz-cart-total,
+            .wishlist-label {
+                display: none;
+            }
+        }
+        ul li i{
+            @media #{ $xs } {
+                font-size: 24px !important;
+            }
+        }
+        ul{
+            @media #{ $xs } {
+                padding: 0 !important;
+            }
+        }
+    }
+    .search-icon {
+        position: relative;
+        display: block;
+        z-index: 1;
+    }
+    @media(max-width: 991px) {
+        .menu-items li a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #fff;
+            transition: background 0.3s;
+        }
+    }
+    .menu-toggle {
+        i {
+            color: #002366;
+        }
+    }
+    @media #{ $md, $sm} {
+        .header-main-menu {
+            position: relative;
+            .header__main-area {
+                position: absolute;
+                right: 0;
+                top: 0;
+            }
+        }
+    }
+    @media #{ $xs } {
+        .header-main-menu {
+            position: relative;
+        }
+        .header__main-area {
+            position: absolute;
+            display: inline-block;
+            right: 0;
+            bottom: 0;
+        }
+        .menu-toggle {
+            position: absolute;
+            display: inline-block;
+            right: 0;
+            bottom: 0;
+        }
+    }
+}

@@ -1,0 +1,385 @@
+@import "../utils";
+.wishlist__table-style {
+  table {
+    th {
+      padding: 10px 10px;
+    }
+  }
+  @media #{$tab} {
+    .product__content {
+        padding-top: 0;
+    }
+    
+}
+@media #{$sm, $xs} {
+  h5 {
+      font-size: 14px !important;
+      line-height: 20px !important;
+  }
+}
+}
+.wishlist__table {
+  padding-top: 60px;
+  padding-bottom: 140px;
+  @media #{ $md } {
+    padding-bottom: 80px;
+  }
+  @media #{ $sm, $xs } {
+    padding-bottom: 50px;
+  }
+  .product__content {
+    padding-left: 20px;
+  }
+  .table__wrapper {
+    padding: 0 30px;
+  }
+  table {
+    th {
+      padding: 20px 0;
+    }
+  }
+}
+.wishlist__table, .wishlist__table-style {
+  .table-responsive-sm {
+    overflow-x: auto;
+  }
+
+  .table__wrapper {
+    width: 100%;
+    border: 1px solid rgba(230, 233, 240, 1);
+    border-radius: 12px;
+    overflow-x: scroll;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th {
+      text-align: center;
+      color: rgba(112, 116, 125, 1);
+      font-weight: 600;
+    }
+
+    td {
+      padding: 20px;
+      text-align: center;
+      color: rgba(112, 116, 125, 1);
+      font-weight: 600;
+
+      .coupon__btn {
+        padding: 4px 16px;
+        display: inline-block;
+      }
+
+      .fa-regular {
+        cursor: pointer;
+
+        &:hover {
+          color: rgba(0, 35, 102, 1);
+        }
+      }
+    }
+
+    tr {
+      .table__data {
+        padding: 30px;
+      }
+    }
+
+    .table__content {
+      border-top: 1px solid rgba(230, 233, 240, 1);
+    }
+  }
+}
+
+.product__content {
+  text-align: left;
+  img {
+    background-color: rgba(243, 243, 244, 1);
+    border-radius: 4px;
+    width: 100%;
+    max-width: 50px;
+    height: 50px;
+  }
+  h5 {
+    font-size: 18px;
+    display: inline-block;
+    padding-left: 10px;
+  }
+}
+
+// Responsive styling for smaller screens
+@media #{$sm, $xs} {
+  .wishlist__table {
+    .table__wrapper {
+      overflow-x: auto;
+    }
+
+    tr {
+      font-size: 14px;
+
+      .table__data {
+        padding: 0;
+      }
+
+      td {
+        padding: 10px;
+
+        .coupon__btn {
+          font-size: 14px;
+          padding: 4px 8px;
+        }
+      }
+    }
+
+    h5 {
+      font-size: 14px !important;
+      line-height: 18px !important;
+      padding-left: 0 !important;
+    }
+  }
+}
+
+@media #{$xl, $tab} {
+  .wishlist__table{
+    table {
+      width: 100%;
+
+      th {
+        padding: 10px 0;
+      }
+
+      td {
+        padding: 10px;
+
+        .coupon__btn {
+          padding: 4px 10px;
+        }
+      }
+
+      tr {
+        .table__data {
+          padding: 10px;
+        }
+      }
+    }
+  }
+}
+
+@media #{$lg, $tab} {
+  .wishlist__table {
+    .table__wrapper {
+      padding: 0;
+    }
+
+    table {
+      width: 100%;
+
+      th {
+        font-size: 14px;
+      }
+
+      td {
+        font-size: 14px;
+
+        .coupon__btn {
+          font-size: 14px;
+          line-height: 18px;
+        }
+      }
+
+      
+    }
+    .product__content {
+      text-align: left;
+      padding-left: 0px;
+  
+      img {
+        background-color: rgba(243, 243, 244, 1);
+        border-radius: 4px;
+      }
+  
+      h5 {
+        font-size: 14px;
+        line-height: 18px;
+        display: inline-block;
+        padding-left: 0px;
+      }
+    }
+  }
+
+
+}
+
+@media #{$md, $tab} {
+  .wishlist__table {
+    tr {
+      td:nth-child(1) {
+        width: 30%;
+      }
+    }
+  }
+}
+
+.table-responsive-sm {
+  overflow-x: auto;
+}
+
+@media #{$tab} {
+  .table-responsive-sm {
+    overflow-x: visible;
+  }
+}
+
+@media #{$xs} {
+  .wishlist__table-style {
+    table {
+      width: 500px;
+    }
+  }
+}
+
+// wishlist small style
+.wishlist__table-small {
+  ul {
+    padding: 0;
+    margin: 0;
+
+    li {
+      list-style-type: none;
+      border: 1px solid #E6E9F0;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      padding: 20px;
+
+      .fa-trash-can {
+        color: rgb(112, 116, 125);
+        cursor: pointer;
+
+        &:hover {
+          color: rgba(0, 35, 102, 1);
+        }
+      }
+    }
+  }
+
+  .wishlist__item-wrapper {
+    position: relative;
+
+    .product__thumbnail {
+      margin-right: 20px;
+      width: 100px;
+      @media #{xs} {
+        margin-right: 0;
+      }
+      img {
+        width: 100%;
+      }
+    }
+
+    .wishlist__product-details {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .product__name {
+        h5 {
+          font-size: 15px !important;
+          line-height: 20px !important;
+        }
+      }
+    }
+
+    .wishlist__details-table {
+      font-size: 15px;
+      .value {
+        span:nth-of-type(1) {
+          color: rgba(132, 132, 132, 1);
+          padding-right: 2px;
+        }
+
+        span:nth-of-type(2) {
+          color: var(--st-theme-1);
+
+        }
+      }
+    }
+  }
+
+  .additional__info-wrapper {
+    position: relative;
+
+    .additional__info {
+      td {
+        color: #297e29;
+        font-size: 13.5px;
+      }
+
+      .label {
+        padding-right: 5px;
+      }
+    }
+
+    .coupon__btn {
+      margin-top: 10px;
+      padding: 7px 20px;
+    }
+
+    .product__remove {
+      position: absolute;
+      top: -120px;
+      right: 0;
+      font-size: 20px;
+
+    }
+
+  }
+}
+
+.wishlist__table-small {
+  display: none;
+}
+
+.wishlist__table {
+  display: block;
+}
+
+@media #{$tab} {
+  .wishlist__table-small {
+    display: block !important;
+  }
+
+  .wishlist__table {
+    display: none !important;
+  }
+  .additional__info {
+    .out__stock-color {
+      color: red;
+    }
+  }
+  
+}
+.benariz__wishlist-message {
+  text-align: center;
+}
+.button__disabled {
+  button {
+    cursor: default;
+    opacity: 0.7;
+    border: 1px solid grey;
+    padding: 4px 16px;
+    border-radius: 7px;
+    line-height: 27px;
+  }
+}
+.wishlist__cart-message {
+  display: none;
+  margin-top: -25px;
+  padding: 10px 0;
+  a {
+    font-weight: 400;
+  }
+}
+
+

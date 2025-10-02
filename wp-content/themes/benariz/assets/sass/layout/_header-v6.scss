@@ -1,0 +1,54 @@
+@import "../utils";
+
+.header__area-v6 {
+    .header__area {
+        .header__top-area {
+            background: var(--st-common-white);
+            padding: 14px 0;
+            border-bottom: 1px solid #E8E8EA; 
+        }
+    }
+    .header__area-v5 {
+        .header__main-area {
+            background: unset;
+            border-top: unset;
+        }
+    }
+    .header__top-area {
+        .top__office-info {
+            ul {
+                @media #{$md,$sm,$xs} {
+                    gap: 20px;
+                }
+                li {
+                    color: var(--st-theme-top-header);
+                }
+            }
+        }
+    }
+    .account__v6 {
+        text-align: right;
+        @media #{$sm,$xs} {
+            display: none;
+        }
+    }
+    .account__v6-small {
+        text-align: right;
+        display: none;
+        @media #{$sm,$xs} {
+            display: block;
+        }
+    }
+    .wishlist__account {
+        .dropdown-content {
+            left: unset;
+            right: 0;
+        }
+        .account {
+            margin-top: 0;
+        }
+    } 
+    .compare {
+        position: relative;
+    }
+}
